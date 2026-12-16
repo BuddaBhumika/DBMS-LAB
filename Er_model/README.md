@@ -16,5 +16,5 @@ The Hotel Booking System is a database project designed to manage hotel bookings
 - DBMS
 - Draw.io
 
-# Project Purpose
-This project demonstrates database concepts such as entities, attributes, relationships, weak entities and cardinality.
+# Experiment Purpose
+This experiment demonstrates database concepts such as entities, attributes, relationships, weak entities and cardinality.
